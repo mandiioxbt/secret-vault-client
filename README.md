@@ -1,17 +1,17 @@
 # Secret Vault Client
 
-Unified secrets management client.
+Unified secrets management client for HashiCorp Vault, AWS Secrets Manager, and Azure Key Vault.
 
 ## Backends
-- HashiCorp Vault
+- HashiCorp Vault (KV v1/v2, Transit)
 - AWS Secrets Manager
 - Azure Key Vault
 - Environment variables (fallback)
 
 ## Features
 - Automatic secret rotation
-- Caching with TTL
+- Client-side caching with TTL
 - Multi-backend failover
+- Audit logging
 
-## License
-MIT
+## License: MIT
